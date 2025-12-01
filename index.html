@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Duel - Multiplayer Arena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #050505;
+        color: #ffffff;
+        font-family: 'Rajdhani', sans-serif;
+        overflow: hidden; /* Prevent scrolling during gameplay */
+        user-select: none;
+      }
+      h1, h2, h3, .title-font {
+        font-family: 'Orbitron', sans-serif;
+      }
+      /* Custom scrollbar for lobby lists if needed */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #111;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+      
+      .neon-text-blue {
+        text-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff;
+      }
+      .neon-text-red {
+        text-shadow: 0 0 5px #ff0055, 0 0 10px #ff0055;
+      }
+      .neon-box-blue {
+        box-shadow: 0 0 10px #00f3ff, inset 0 0 5px #00f3ff;
+        border: 1px solid #00f3ff;
+      }
+      .neon-box-red {
+        box-shadow: 0 0 10px #ff0055, inset 0 0 5px #ff0055;
+        border: 1px solid #ff0055;
+      }
+      canvas {
+        display: block;
+        touch-action: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
